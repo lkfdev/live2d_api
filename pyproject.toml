@@ -1,0 +1,10 @@
+﻿[project]
+name = "live2d-api"
+version = "1.0.0"
+description = "Live2D Model API built with FastAPI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+]

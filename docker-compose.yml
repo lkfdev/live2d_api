@@ -1,0 +1,10 @@
+﻿services:
+  live2d-api:
+    build: .
+    container_name: live2d-api
+    ports:
+      - "666:666"
+    volumes:
+      # Mount resources so models can be added/removed without rebuilding
+      - ./resources:/app/resources
+    restart: unless-stopped
